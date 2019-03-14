@@ -6,15 +6,13 @@
 
 #  API 목록 
 | 구분 코드  | 설명 | 호출 주소 |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | 001  | 스탬프(포인트) 적립 API | /api/open/save |
-| 002  | 스탬프(포인트) 차감 API | /api/open/use |
-| 002  | 스탬프(포인트) 차감 API | /api/open/use |
-| Content Cell  | Content Cell  |
+| 001  | 스탬프(포인트) 차감 API | /api/open/use |
+| 002 | 적립(차감) 내역 API | /api/open/history |
+| 003 | 보유 스탬프(포인트) 조회 API | /api/open/balance |
 
 
-| 002 | 적립(차감) 내역 API | /api/open/history|
-| 003 | 보유 스탬프(포인트) 조회 API | /api/open/balance|
 
 1. 스탬프(포인트) 적립 API
 2. 스탬프(포인트) 차감 API
