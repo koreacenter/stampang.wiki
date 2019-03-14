@@ -42,7 +42,7 @@
 2. [차감 API 호출 해보기](http://stampang-test.makeshop.co.kr/api/open/use?id=1&device=openapi&auth_code=1117c648c4a5ca29dc2eb61f60e52dbe8&number=01011111111&count=2)
 
 
-## # 002. 적립(차감) 내역 API
+## 002. 적립(차감) 내역 API
 
 ### 1) 호출 파라메타 정의
 
@@ -116,7 +116,7 @@
 
 
 
-## # 003. 보유 스탬프(포인트) 조회
+## 003. 보유 스탬프(포인트) 조회
 
 ### 1) 호출 파라메타 정의
 
@@ -138,5 +138,4 @@
 
 
 ### 3) API 호출 해보기
-
-* "보유 스탬프(포인트) API 호출 해보기":http://stampang-test.makeshop.co.kr/api/open/balance?id=1&device=openapi&auth_code=1117c648c4a5ca29dc2eb61f60e52dbe8&phone=01011111111
+* [보유 스탬프(포인트) API 호출 해보기](http://stampang-test.makeshop.co.kr/api/open/balance?id=1&device=openapi&auth_code=1117c648c4a5ca29dc2eb61f60e52dbe8&phone=01011111111)
