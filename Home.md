@@ -6,4 +6,3 @@
 - 이쁜 홈페이지 👍 : https://stampang.com
 - 네이버 블로그 : https://blog.naver.com/stamppang
 - 페이스북 : https://www.facebook.com/makestampang/
- (이벤트 자주 합니다. 아는 사람이 없어서 그렇지..ㅇㅅㅇ)
