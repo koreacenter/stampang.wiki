@@ -3,7 +3,7 @@
 > 고객의 휴대폰 번호만 있으면 적립/사용 가능합니다! 
 > 스탬프(포인트) 적립/사용 뿐만 아니라, 가맹점별 자체 쿠폰(ex. 할인 쿠폰) 발행 가능하고, 스탬프팡 앱을 설치한 고객에게는 푸쉬도 발송 가능합니다. 그외 많은 기능들은 제공하고 있어서, 아래에 기능 리스트업 합니다.
 
-
+`dfgfg`
 - PC 홈페이지 : https://stampang.com
 - 네이버 블로그 : https://blog.naver.com/stamppang
 - 페이스북 : https://www.facebook.com/makestampang/
