@@ -1,7 +1,7 @@
 # 스탬프팡 나,대기 OPEN API
 * GraphQL를 사용하였습니다.
 * 도메인 : https://wait.stampang.com
-* GrapQL URL : /gql?id=상점번호&auth_code=인증코드
+* GraphQL URL : /gql?id=상점번호&auth_code=인증코드
 
 
 #  API 종류
