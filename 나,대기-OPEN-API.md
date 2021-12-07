@@ -4,10 +4,11 @@
 * URL :  /gql?id=상점번호&auth_code=인증코드&device=openapi
 
 #  API 종류
-| 구분 코드  | 설명 | 쿼리명 |
-| :---: | ------------- | ------------- |
-| 001  | 대기목록 API | waitingList |
-
+| 구분 코드  | 설명 | 쿼리명 | 쿼리타입 |
+| :---: | ------------- | ------------- | ------------- |
+| 001  | 대기 목록 API | waitingList | query |
+| 002  | 대기하기 API | createMemberTicket | mutation |
+| 003  | 대기 상태 변경 API | changeStatus | mutation |
 
 # API 설명
 
@@ -22,7 +23,6 @@
  | id | 상점 고유번호 |  | O |
  | auth_code | 인증키 |  개발팀한테 받은 인증키 |  O |
  | device | 디바이스 정보 | 'openapi' 고정값 | O |
- 
     
 ### GraphQL 쿼리 문자열
 
@@ -72,4 +72,75 @@
           ]
         }
       }
+    }
+
+
+## 002. 대기하기 API (오픈예정)
+    - marketingAgree : 상점 마케팅 동의 여부 (Integer) // 0:미동의, 1:동의
+    - people: 대기 인원수 (integer)
+    - phone: 고객 휴대폰 번호 (String)
+
+### 호출 파라메타 정의 (request)
+
+ | 필드명 | 설명 | 비고 | 필수 여부 |
+ | ------------- | ------------- | ------------- | :---: |
+ | id | 상점 고유번호 |  | O |
+ | auth_code | 인증키 |  개발팀한테 받은 인증키 |  O |
+ | device | 디바이스 정보 | 'openapi' 고정값 | O |
+ 
+### GraphQL 쿼리 문자열
+
+    mutation ($marketingAgree: Int!, $people: Int!, $phone: String!) {
+        createMemberTicket(marketingAgree: $marketingAgree, people: $people, phone: $phone) {
+            ticket
+            dbid
+            waitCount
+        }
+    }
+
+### GraphQL 변수
+    {"marketingAgree": 1, "people": 4, "phone": "01012345678"}
+
+### GraphQL 호출 결과
+    {
+        "data": {
+            "createMemberTicket": {
+                "ticket": 1,
+                "dbid": 2270,
+                "waitCount": 1
+            }
+        }
+    }
+
+
+## 003. 대기 상태 변경 API (오픈예정)
+    - dbid: 대기내역 고유번호
+    - status: 변경할 상태 (String) // "1":완료, "2": 취소
+
+### 호출 파라메타 정의 (request)
+
+ | 필드명 | 설명 | 비고 | 필수 여부 |
+ | ------------- | ------------- | ------------- | :---: |
+ | id | 상점 고유번호 |  | O |
+ | auth_code | 인증키 |  개발팀한테 받은 인증키 |  O |
+ | device | 디바이스 정보 | 'openapi' 고정값 | O |
+    
+### GraphQL 쿼리 문자열
+
+    mutation ($dbid: Int!, $status: String!) {
+        changeStatus(dbid: $dbid, status: $status) {
+            status
+        }
+    }
+
+### GraphQL 변수
+    {"dbid": 2270, "status": 1}
+
+### GraphQL 호출 결과
+    {
+        "data": {
+            "changeStatus": {
+                "status": 2
+            }
+        }
     }
