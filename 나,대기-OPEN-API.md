@@ -15,6 +15,7 @@
 ## 001. 대기목록 API
     - 최근 6시간만 조회됩니다.
     - 고객의 휴대폰 번호(phone)으로 필터링 가능합니다.
+    - 대기 인원수별(people)로 필터링 가능합니다.
 
 ### 호출 파라메타 정의 (request)
 
@@ -26,9 +27,9 @@
     
 ### GraphQL 쿼리 문자열
 
-    query waitingList($phone: String) {
+    query waitingList($phone: String, $people: Int) {
         # 리스트
-        list: waitingList(phone_Contains: $phone) {
+        list: waitingList(phone_Contains: $phone, people:$people) {
             totalCount # 목록 총 개수
             edges {
                 node {
