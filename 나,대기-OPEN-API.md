@@ -29,7 +29,7 @@
 
     query waitingList($phone: String, $people: Int) {
         # 리스트
-        list: waitingList(phone_Contains: $phone, people:$people) {
+        list: waitingList(phone_Contains: $phone, people: $people) {
             totalCount # 목록 총 개수
             edges {
                 node {
