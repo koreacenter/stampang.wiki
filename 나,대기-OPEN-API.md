@@ -75,7 +75,7 @@
     }
 
 
-## 002. 대기하기 API (오픈예정)
+## 002. 대기하기 API
     - marketingAgree : 상점 마케팅 동의 여부 (Integer) // 0:미동의, 1:동의
     - people: 대기 인원수 (integer)
     - phone: 고객 휴대폰 번호 (String)
@@ -113,8 +113,8 @@
     }
 
 
-## 003. 대기 상태 변경 API (오픈예정)
-    - dbid: 대기내역 고유번호
+## 003. 대기 상태 변경 API
+    - dbid: 대기고유번호
     - status: 변경할 상태 (String) // "1":완료, "2": 취소
 
 ### 호출 파라메타 정의 (request)
